@@ -1,0 +1,5 @@
+Synthetic DRAM SEM Dataset Generation Contribution
+
+Prepared by Bishal Roy.
+
+This contribution contains a modular Python generator and sixty verified sample pairs for DRAM image registration/template matching. It includes ten distinct DRAM layout families, embedded physical landmarks, CSV ground-truth labels, and separate annotated debug previews. Raw reference images remain clean grayscale, while search images use a balanced easy/medium/hard capture-noise curriculum.
